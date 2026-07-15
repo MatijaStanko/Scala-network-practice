@@ -18,14 +18,14 @@ object Main {
       SimpleMetric("server-3", "network-traffic", 980_000_000, "bps")
     )
 
-    println("IZVEŠTAJ O MREZNOM OPTERECENJU")
+    println("IZVESTAJ O MREZNOM OPTERECENJU")
     println("=" * 80)
 
     println(
       f"${"Uredjaj"}%-12s | " +
         f"${"Metrika"}%-20s | " +
         f"${"Vrednost"}%-13s | " +
-        f"${"Util."}%-7s | " +
+        f"${"Util"}%-7s | " +
         "Opterecenje"
     )
 
